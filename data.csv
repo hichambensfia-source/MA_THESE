@@ -1,7 +1,19 @@
 Synthesis method;Kaolin;Reaction Conditions;Type of zeolite;Advantages;Limitations;BET surface area (m2 /g);Ref
 ;source;;;;;;
 Hydrothermal ;Egypt;Calcination of kaolin: T=800 �C, t=6 h.;Zeolite Na-Y;;;;(Bahgaat et al., 2020)
-;;Calcination: T=550 �C, T=5 h  ;;;;;
+Hydrothermal ;;Metakaolin +NaOH (4.0, 5.0, 6.0, and 7.0 M);;;;;
+;;Aging: T=40 �C, t=24 h;;;;;
+;;Crystallization: T=100 �C, t=12 h;;;;;
+;;Drying: T=60 �C, 24 h;;;;;
+;;;;;;;
+Hydrothermal ;China;"10 g kaolinite + 50 mL NaOH solution (NaOH addition: 4.65 g; concentration: 2.32 M)�";Hydroxy-sodalite;;;;(Zheng et al., 2025)
+;; The molar ratio of Na/(Si+Al) and liquid-solid ratio (L/S) in this mixture is 0.75 and 5 mL/g. (20 min) ;(HySOD);;;;
+;;Crystallization: T=100 �C, t=5 h;;;;;
+;;Drying: T=80 �C;;;;;
+Hydrothermal ;Nigeria;Calcination of kaolin: T=900 �C, t=6 h;Zeolite Na-Y;;;672;(Ajayi et al., 2018)
+;;Dealumination of metakaolin for 10 min.;;;;;
+;;Aging : t=8 days;;;;;
+;;Crystallization : T=95 �C, t=72 h;;;;;;;Calcination: T=550 �C, T=5 h  ;;;;;
 ;;Metakaolin +NaOH 1.0 M (10 g/100 ml);;;;;
 ;;Aging: T=25 �C, t=24 h;;;;;
 ;;Crystallization: T=90 �C, t=48 h;;;;;
@@ -30,19 +42,7 @@ Hydrothermal ;South African;Pre-treatment of kaolin;ZSM-5;;;146.15;(Aliyu et al.
 ;;;;;;;
 ;;;;;;;
 ;;;;;;;
-Hydrothermal ;;Metakaolin +NaOH (4.0, 5.0, 6.0, and 7.0 M);;;;;
-;;Aging: T=40 �C, t=24 h;;;;;
-;;Crystallization: T=100 �C, t=12 h;;;;;
-;;Drying: T=60 �C, 24 h;;;;;
-;;;;;;;
-Hydrothermal ;China;"10 g kaolinite + 50 mL NaOH solution (NaOH addition: 4.65 g; concentration: 2.32 M)�";Hydroxy-sodalite;;;;(Zheng et al., 2025)
-;; The molar ratio of Na/(Si+Al) and liquid-solid ratio (L/S) in this mixture is 0.75 and 5 mL/g. (20 min) ;(HySOD);;;;
-;;Crystallization: T=100 �C, t=5 h;;;;;
-;;Drying: T=80 �C;;;;;
-Hydrothermal ;Nigeria;Calcination of kaolin: T=900 �C, t=6 h;Zeolite Na-Y;;;672;(Ajayi et al., 2018)
-;;Dealumination of metakaolin for 10 min.;;;;;
-;;Aging : t=8 days;;;;;
-;;Crystallization : T=95 �C, t=72 h;;;;;
+
 ;;;;;;;
 ;;;;;;;
 Alkali-fusion;Ethiopia;1,25 g raw kaolin + 1,5 g NaOH mixture (30 min) ;Zeolite A;Alkali fusion method of synthesis was the best synthesis method in terms of time, Use of low-quality raw materials and production of high-quality anhydrous zeolite;High energy consumption and costs;;(Ayele et al., 2016)
